@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="description" content="AIR TO AIR Delivery Service — food and small parcel delivery in Nkawkaw, Kwahu West.">
+  <title>AIR TO AIR Delivery Service</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root{--gold:#d6ad52;--gold2:#f1d58c;--bg:#090909;--panel:#151515;--muted:#b8b3a7;--line:#3a3020}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    .wrap{max-width:760px;margin:auto;padding:0 18px 42px}
+    header{padding:26px 0 20px;display:flex;align-items:center;gap:13px;border-bottom:1px solid var(--line)}
+    .mark{width:48px;height:48px;border:2px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:19px}
+    .brand{font-weight:900;letter-spacing:1.5px;font-size:18px}.tag{color:var(--gold2);font-size:11px;letter-spacing:2px;margin-top:3px}
+    .hero{padding:42px 0 28px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:12px}
+    h1{font-size:clamp(34px,8vw,54px);line-height:1.04;margin:12px 0}.gold{color:var(--gold2)}
+    .lead{color:#c8c4bb;line-height:1.6;max-width:560px}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+    a.btn,button.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:800;text-decoration:none;cursor:pointer;font-size:14px}
+    .primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17120a}.secondary{border:1px solid var(--gold)!important;color:var(--gold2);background:transparent}
+    .section-title{font-size:22px;margin:30px 0 14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .card{background:linear-gradient(145deg,#191919,#101010);border:1px solid var(--line);border-radius:16px;padding:18px}
+    .icon{font-size:28px}.card h3{margin:9px 0 6px}.card p{color:var(--muted);font-size:13px;line-height:1.5;margin:0}
+    .order{margin-top:28px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+    label{display:block;font-size:13px;color:var(--gold2);font-weight:700;margin:13px 0 6px}
+    input,select,textarea{width:100%;padding:13px;border-radius:10px;border:1px solid #49402f;background:#0d0d0d;color:#fff;font:inherit}
+    textarea{min-height:84px;resize:vertical}.full{width:100%;margin-top:16px}
+    .note{font-size:12px;color:#aaa;margin-top:10px;line-height:1.5}
+    footer{border-top:1px solid var(--line);margin-top:30px;padding-top:20px;color:#aaa;font-size:13px;line-height:1.8}
+    footer strong{color:var(--gold2)} .pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:6px 10px;color:var(--gold2);font-size:12px;margin:5px 5px 0 0}
+    @media(max-width:480px){.grid{grid-template-columns:1fr}.hero{padding-top:32px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">A2A</div>
+    <div><div class="brand">AIR TO AIR</div><div class="tag">DELIVERY SERVICE</div></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">NKAWKAW • KWAHU WEST</div>
+      <h1>Fast delivery.<br><span class="gold">Peace of mind.</span></h1>
+      <p class="lead">Your local delivery partner for food and small parcels. Place your request and our team will contact you on WhatsApp to confirm the details.</p>
+      <div class="actions">
+        <a class="btn primary" href="#order">Place an order</a>
+        <a class="btn secondary" href="https://wa.me/233503550108" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+      <span class="pill">Food delivery</span><span class="pill">Small parcels</span><span class="pill">Local service</span>
+    </section>
+
+    <h2 class="section-title">What we deliver</h2>
+    <section class="grid">
+      <article class="card"><div class="icon">🍔</div><h3>Food delivery</h3><p>Get meals delivered from your preferred food vendor in our service area.</p></article>
+      <article class="card"><div class="icon">📦</div><h3>Small parcels</h3><p>Send small items and parcels conveniently within our local service area.</p></article>
+    </section>
+
+    <section class="order" id="order">
+      <div class="eyebrow">QUICK ORDER</div>
+      <h2 class="section-title" style="margin-top:8px">Tell us what you need</h2>
+      <form id="orderForm">
+        <label for="service">Delivery type</label>
+        <select id="service" required><option value="">Choose a service</option><option>Food delivery</option><option>Small parcel delivery</option></select>
+        <label for="customer">Your name</label>
+        <input id="customer" autocomplete="name" placeholder="Enter your name" required>
+        <label for="phone">Your phone number</label>
+        <input id="phone" type="tel" autocomplete="tel" placeholder="e.g. 024 000 0000" required>
+        <label for="pickup">Pickup location / vendor</label>
+        <input id="pickup" placeholder="Where should we collect it?" required>
+        <label for="dropoff">Delivery location</label>
+        <input id="dropoff" placeholder="Where should we deliver it?" required>
+        <label for="details">Order details</label>
+        <textarea id="details" placeholder="Describe the food or parcel"></textarea>
+        <button class="btn primary full" type="submit">Send order through WhatsApp</button>
+        <p class="note">This sends your order details to AIR TO AIR on WhatsApp. Your delivery request is confirmed only after our team replies.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <strong>AIR TO AIR Delivery Service</strong><br>
+    Serving Nkawkaw, Kwahu West, Ghana.<br>
+    WhatsApp: <a href="https://wa.me/233503550108" style="color:#f1d58c">050 355 0108</a><br>
+    Business contact: <a href="tel:+233598490732" style="color:#f1d58c">059 849 0732</a><br>
+    <span style="font-size:11px">Service availability and delivery fees are confirmed directly with our team.</span>
+  </footer>
+</div>
+<script>
+  const form = document.getElementById('orderForm');
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const value = id => document.getElementById(id).value.trim();
+    const message = [
+      'Hello AIR TO AIR Delivery Service, I want to place an order.',
+      '',
+      'Delivery type: ' + value('service'),
+      'Name: ' + value('customer'),
+      'Phone: ' + value('phone'),
+      'Pickup/vendor: ' + value('pickup'),
+      'Delivery location: ' + value('dropoff'),
+      'Details: ' + (value('details') || 'Not provided')
+    ].join('\n');
+    window.open('https://wa.me/233503550108?text=' + encodeURIComponent(message), '_blank');
+  });
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+  }
+</script>
+</body>
+</html>

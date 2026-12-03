@@ -1,0 +1,10 @@
+{
+  "name": "AIR TO AIR Delivery Service",
+  "short_name": "AIR TO AIR",
+  "description": "Food and small parcel delivery in Nkawkaw, Ghana.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
