@@ -75,6 +75,12 @@
         <input id="dropoff" placeholder="Where should we deliver it?" required>
         <label for="details">Order details</label>
         <textarea id="details" placeholder="Describe the food or parcel"></textarea>
+        <label for="payment">Payment method</label>
+<select id="payment" required>
+  <option value="">Choose payment method</option>
+  <option>MTN Mobile Money - 0598490732</option>
+  <option>Telecel Cash - 0503550108</option>
+</select>
         <button class="btn primary full" type="submit">Send order through WhatsApp</button>
         <p class="note">This sends your order details to AIR TO AIR on WhatsApp. Your delivery request is confirmed only after our team replies.</p>
       </form>
